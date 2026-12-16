@@ -1,0 +1,174 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #303044;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#a {
+    width: 90%;
+    max-width: 850px;
+    background: white;
+    padding: 20px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+#b {
+    width: 50%;
+    padding: 30px;
+}
+
+#b h1 {
+    font-size: 40px;
+    color: #202039;
+    margin-bottom: 20px;
+}
+
+#b p {
+    font-size: 13px;
+    color: #555;
+    line-height: 20px;
+    margin-bottom: 20px;
+}
+
+#b ul {
+    list-style: none;
+    margin-bottom: 35px;
+}
+
+#b li {
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+#b li::before {
+    content: "✓";
+    background: #f45c55;
+    color: white;
+    border-radius: 50%;
+    padding: 3px 5px;
+    margin-right: 10px;
+}
+
+#b label {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#b input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    margin-bottom: 18px;
+}
+
+#b button {
+    width: 100%;
+    padding: 15px;
+    background: #202039;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+#b button:hover {
+    background: #f45c55;
+}
+
+#c {
+    width: 50%;
+    height: 480px;
+    background: linear-gradient(140deg, #ff604e, #ff426f);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+#d {
+    width: 75%;
+    height: 65%;
+    background: #f2f0ff;
+    border: 9px solid #202039;
+    border-radius: 12px;
+    position: relative;
+    margin-top: 30px;
+}
+
+#e {
+    height: 25px;
+    background: #202039;
+    color: #ff604e;
+    padding-left: 10px;
+    font-size: 13px;
+}
+
+#f {
+    width: 60%;
+    height: 180px;
+    background: #dedcf0;
+    margin: 15px;
+    border-radius: 5px;
+}
+
+#g {
+    width: 35%;
+    height: 100px;
+    background: white;
+    position: absolute;
+    top: -25px;
+    right: -20px;
+}
+
+#h {
+    width: 90px;
+    height: 90px;
+    background: white;
+    border-radius: 5px;
+    position: absolute;
+    right: 5px;
+    top: 48%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#i {
+    width: 65px;
+    height: 65px;
+    border: 8px solid #f45c55;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+@media (max-width: 650px) {
+    #a {
+        flex-direction: column;
+    }
+
+    #b, #c {
+        width: 100%;
+    }
+}

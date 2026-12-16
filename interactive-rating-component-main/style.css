@@ -1,0 +1,114 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #141519;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#a {
+    width: 440px;
+    background: #202a36;
+    padding: 35px;
+    border-radius: 25px;
+}
+
+#b {
+    width: 45px;
+    height: 45px;
+    background: #293440;
+    color: #ff7818;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    margin-bottom: 30px;
+}
+
+#c {
+    color: white;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+#d {
+    color: #929ba8;
+    font-size: 15px;
+    line-height: 25px;
+    margin-bottom: 25px;
+}
+
+#e {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 32px;
+}
+
+#f, #h, #j, #l, #n {
+    display: none;
+}
+
+#g, #i, #k, #m, #o {
+    width: 55px;
+    height: 55px;
+    background: #293440;
+    color: #a6aeb9;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#g:hover, #i:hover, #k:hover, #m:hover, #o:hover {
+    background: #7c8795;
+    color: white;
+}
+
+#f:checked + #g,
+#h:checked + #i,
+#j:checked + #k,
+#l:checked + #m,
+#n:checked + #o {
+    background: #ff7818;
+    color: #202a36;
+}
+
+#p {
+    width: 100%;
+    padding: 15px;
+    background: #ff7818;
+    color: #252b32;
+    border: none;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    cursor: pointer;
+}
+
+#p:hover {
+    background: white;
+}
+
+@media (max-width: 480px) {
+    #a {
+        width: 90%;
+        padding: 25px;
+    }
+
+    #g, #i, #k, #m, #o {
+        width: 45px;
+        height: 45px;
+    }
+}
