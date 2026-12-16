@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <script>
+        let name = "Tekla";
+        let lastname = "Kapanadze";
+        let age = 11;
+        let city = "Tbilisi";
+
+        console.log("My name is " + name + " " + lastname + ". I am " + age + " years old and I live in " + city );
+        // toUpperCase() - ყველა ასოს დიდ ასოდ აქცევს
+        let text = "hello world";
+        console.log(text.toUpperCase());
+
+        // trim() - შლის ზედმეტ დაშორებებს ტექსტის დასაწყისში და ბოლოში
+        let word = "   Hello   ";
+        console.log(word.trim());
+
+        // startsWith() - ამოწმებს, იწყება თუ არა ტექსტი მითითებული ასოთი ან სიტყვით
+        let sentence = "Hello World";
+        console.log(sentence.startsWith("Hello"));
+
+        // Math.random() აბრუნებს შემთხვევით რიცხვს 0 დან 1 მდე
+        // Math.ceil() რიცხვს ამრგვალებს უახლოეს დიდ მთელ რიცხვამდე
+        // Math.floor() რიცხვს ამრგვალებს უახლოეს პატარა მთელ რიცხვამდე
+        // Number.isInteger() ამოწმებს  არის თუ არა რიცხვი მთელი
+        console.log(Math.random());
+        console.log(Math.ceil(4.3));
+        console.log(Math.floor(4.8));
+        console.log(Number.isInteger(5));
+        console.log(Number.isInteger(5.5));
+    </script>
+</body>
+</html>
